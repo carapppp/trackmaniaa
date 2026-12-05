@@ -2591,7 +2591,6 @@
     {
       "player": {
         "name": "AVNI001",
-        "tag": "$FF0$SCS",
         "id": "3477de7d-17dd-45d7-9fd7-913fbc3e96da",
         "zone": {
           "id": "301fe53d-7e13-11e8-8060-e284abfd2bc4",
@@ -2833,13 +2832,13 @@
         "name": "II--WARTEM-2025",
         "id": "64c7f2b0-f37d-4e9d-9975-1d399e289850",
         "zone": {
-          "id": "301fb654-7e13-11e8-8060-e284abfd2bc4",
-          "name": "Seine-Maritime",
-          "flag": "Seine-Maritime",
+          "id": "301f7274-7e13-11e8-8060-e284abfd2bc4",
+          "name": "Haute-Savoie",
+          "flag": "Haute-Savoie",
           "parent": {
-            "id": "301fb0d7-7e13-11e8-8060-e284abfd2bc4",
-            "name": "Normandie",
-            "flag": "normandie",
+            "id": "301f6458-7e13-11e8-8060-e284abfd2bc4",
+            "name": "Auvergne-Rhône-Alpes",
+            "flag": "auvergne-rhone-alpes",
             "parent": {
               "id": "301f6188-7e13-11e8-8060-e284abfd2bc4",
               "name": "France",
