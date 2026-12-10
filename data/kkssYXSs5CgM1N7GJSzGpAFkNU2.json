@@ -43,7 +43,7 @@
     {
       "player": {
         "name": "Lkr_bolle_eoc",
-        "tag": "$S$F50NED",
+        "tag": "$F0F¬$666HF$F0F»$FFF",
         "id": "48e1489b-57d0-4fb4-b2c9-8e6e21827e8e",
         "zone": {
           "id": "30209e41-7e13-11e8-8060-e284abfd2bc4",
@@ -112,7 +112,7 @@
     {
       "player": {
         "name": "nsc-Ferry-eoc",
-        "tag": "$S$F50NED",
+        "tag": "$F0F¬$666HF$F0F»$FFF",
         "id": "20018df1-3812-4a90-97e8-5980826a63be",
         "zone": {
           "id": "30209e41-7e13-11e8-8060-e284abfd2bc4",
@@ -3804,6 +3804,6 @@
       "url": "/api/download/ghost/afc8fae9-7096-4757-94b2-847999d141db"
     }
   ],
-  "playercount": 472,
+  "playercount": 473,
   "lockedLeaderboard": false
 }
