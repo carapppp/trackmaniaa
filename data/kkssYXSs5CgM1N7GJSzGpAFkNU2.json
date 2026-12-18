@@ -447,7 +447,6 @@
     {
       "player": {
         "name": "Zentrian",
-        "tag": "$S$60FS$FFFPLIT",
         "id": "1277aa8a-9d33-43e8-8ec4-9cf0b9ac4265",
         "zone": {
           "id": "30228671-7e13-11e8-8060-e284abfd2bc4",
@@ -2170,7 +2169,7 @@
     {
       "player": {
         "name": "Denniss..",
-        "tag": "$S$F50NL",
+        "tag": "$1D5GLORP",
         "id": "e8f35258-b507-487d-b470-52587d1445a6",
         "zone": {
           "id": "30209e41-7e13-11e8-8060-e284abfd2bc4",
@@ -3592,7 +3591,7 @@
     {
       "player": {
         "name": "A-WaffleGuy",
-        "tag": "$D7S$FC5O$D70N",
+        "tag": "$S$D70$FC5$D70$FC5++",
         "id": "8710ed78-e877-4c2f-a0c0-09d55f0d1c26",
         "zone": {
           "id": "301e606d-7e13-11e8-8060-e284abfd2bc4",
@@ -3814,6 +3813,6 @@
       "url": "/api/download/ghost/2cd74255-df87-4765-9704-273f9aaf8479"
     }
   ],
-  "playercount": 478,
+  "playercount": 479,
   "lockedLeaderboard": false
 }
