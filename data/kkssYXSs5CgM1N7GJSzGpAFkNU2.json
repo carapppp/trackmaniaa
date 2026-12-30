@@ -1535,7 +1535,7 @@
     {
       "player": {
         "name": "Kaziehh",
-        "tag": "$S$F60Z$F80H$F903",
+        "tag": "$S$F60Z$F80H",
         "id": "5c25cb75-36ea-4cfc-b0ef-0102faa71ab4",
         "zone": {
           "id": "30209e41-7e13-11e8-8060-e284abfd2bc4",
@@ -1873,6 +1873,36 @@
     },
     {
       "player": {
+        "name": "FLYFIGHTER44",
+        "id": "87246067-758d-4725-aaf7-5ae8413aae73",
+        "zone": {
+          "id": "3020a27d-7e13-11e8-8060-e284abfd2bc4",
+          "name": "Norway",
+          "flag": "NOR",
+          "parent": {
+            "id": "301e2106-7e13-11e8-8060-e284abfd2bc4",
+            "name": "Europe",
+            "flag": "europe",
+            "parent": {
+              "id": "301e1b69-7e13-11e8-8060-e284abfd2bc4",
+              "name": "World",
+              "flag": "WOR"
+            }
+          }
+        },
+        "meta": {
+          "profile": {}
+        }
+      },
+      "position": 50,
+      "time": 73174,
+      "score": 73174,
+      "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_87246067-758d-4725-aaf7-5ae8413aae73_(1'13''17).replay.gbx",
+      "timestamp": "2026-12-30T15:56:43+00:00",
+      "url": "/api/download/ghost/7a8b1d4c-9918-42e9-8b93-0f7852508aa1"
+    },
+    {
+      "player": {
         "name": "JanTM-",
         "tag": "$FC5W.",
         "id": "e9345be4-1f4a-45fc-8032-e9be8a4286d5",
@@ -1903,7 +1933,7 @@
           }
         }
       },
-      "position": 50,
+      "position": 51,
       "time": 73198,
       "score": 73198,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_e9345be4-1f4a-45fc-8032-e9be8a4286d5_(1'13''19).replay.gbx",
@@ -1930,7 +1960,7 @@
           }
         }
       },
-      "position": 51,
+      "position": 52,
       "time": 73198,
       "score": 73198,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_ad309cf1-447e-4b05-8f37-d99326c1899c_(1'13''19).replay.gbx",
@@ -1970,7 +2000,7 @@
           "profile": {}
         }
       },
-      "position": 52,
+      "position": 53,
       "time": 73234,
       "score": 73234,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_c948df0f-4385-4004-9c6f-d9cf4e2f8882_(1'13''23).replay.gbx",
@@ -2011,7 +2041,7 @@
           "profile": {}
         }
       },
-      "position": 53,
+      "position": 54,
       "time": 73264,
       "score": 73264,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_0a6c2857-57a4-422e-a840-23a3f38e9522_(1'13''26).replay.gbx",
@@ -2052,7 +2082,7 @@
           "profile": {}
         }
       },
-      "position": 54,
+      "position": 55,
       "time": 73299,
       "score": 73299,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_e50288e3-43ef-45cd-98ee-4531d10a4a11_(1'13''29).replay.gbx",
@@ -2088,7 +2118,7 @@
           "profile": {}
         }
       },
-      "position": 55,
+      "position": 56,
       "time": 73308,
       "score": 73308,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_7ce25ea7-a4d7-4bea-88c2-3a389f27bca1_(1'13''30).replay.gbx",
@@ -2129,7 +2159,7 @@
           "profile": {}
         }
       },
-      "position": 56,
+      "position": 57,
       "time": 73314,
       "score": 73314,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_53d2f483-3535-4fc5-8fef-2baa874e6ada_(1'13''31).replay.gbx",
@@ -2167,7 +2197,7 @@
           }
         }
       },
-      "position": 57,
+      "position": 58,
       "time": 73319,
       "score": 73319,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_8adfddf1-a2c0-4022-987a-d2eed6dc7031_(1'13''31).replay.gbx",
@@ -2200,7 +2230,7 @@
           }
         }
       },
-      "position": 58,
+      "position": 59,
       "time": 73329,
       "score": 73329,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_ef5b7471-657a-4190-934c-4267edb6944c_(1'13''32).replay.gbx",
@@ -2238,7 +2268,7 @@
           }
         }
       },
-      "position": 59,
+      "position": 60,
       "time": 73379,
       "score": 73379,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_e8f35258-b507-487d-b470-52587d1445a6_(1'13''37).replay.gbx",
@@ -2269,7 +2299,7 @@
           "profile": {}
         }
       },
-      "position": 60,
+      "position": 61,
       "time": 73398,
       "score": 73398,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_638c1eb1-ca4c-4e68-a6f3-477616f55d3e_(1'13''39).replay.gbx",
@@ -2314,7 +2344,7 @@
           }
         }
       },
-      "position": 61,
+      "position": 62,
       "time": 73404,
       "score": 73404,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_69fb2f8e-2abf-4adb-90d9-f3f51311ce69_(1'13''40).replay.gbx",
@@ -2355,7 +2385,7 @@
           "profile": {}
         }
       },
-      "position": 62,
+      "position": 63,
       "time": 73409,
       "score": 73409,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_147a6501-d32e-473d-8405-f078dda9bc43_(1'13''40).replay.gbx",
@@ -2398,7 +2428,7 @@
           }
         }
       },
-      "position": 63,
+      "position": 64,
       "time": 73414,
       "score": 73414,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_b2aaf54a-2577-4f6b-86a6-cd45779db291_(1'13''41).replay.gbx",
@@ -2439,7 +2469,7 @@
           "profile": {}
         }
       },
-      "position": 64,
+      "position": 65,
       "time": 73429,
       "score": 73429,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_060e53ea-e7d3-4a8d-a0d6-b83c62f32bed_(1'13''42).replay.gbx",
@@ -2480,7 +2510,7 @@
           "profile": {}
         }
       },
-      "position": 65,
+      "position": 66,
       "time": 73464,
       "score": 73464,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_f4dc1af7-3bce-402f-aeae-44aae841b0c6_(1'13''46).replay.gbx",
@@ -2524,7 +2554,7 @@
           }
         }
       },
-      "position": 66,
+      "position": 67,
       "time": 73479,
       "score": 73479,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_c4c7b097-7bec-4b27-a990-7b3e327db8c2_(1'13''47).replay.gbx",
@@ -2565,7 +2595,7 @@
           "profile": {}
         }
       },
-      "position": 67,
+      "position": 68,
       "time": 73917,
       "score": 73917,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_3815cec3-c803-4801-8023-0074bdb10eba_(1'13''91).replay.gbx",
@@ -2603,7 +2633,7 @@
           }
         }
       },
-      "position": 68,
+      "position": 69,
       "time": 74053,
       "score": 74053,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_967d3eac-8b0c-476b-9b1d-b9cb701e94bc_(1'14''5).replay.gbx",
@@ -2639,42 +2669,12 @@
           "profile": {}
         }
       },
-      "position": 69,
+      "position": 70,
       "time": 74199,
       "score": 74199,
       "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_2b63e360-1b21-45c5-9943-fdfb47a24434_(1'14''19).replay.gbx",
       "timestamp": "2026-07-12T09:34:59+00:00",
       "url": "/api/download/ghost/529edaf9-48ea-440e-80fb-76755b985560"
-    },
-    {
-      "player": {
-        "name": "FLYFIGHTER44",
-        "id": "87246067-758d-4725-aaf7-5ae8413aae73",
-        "zone": {
-          "id": "3020a27d-7e13-11e8-8060-e284abfd2bc4",
-          "name": "Norway",
-          "flag": "NOR",
-          "parent": {
-            "id": "301e2106-7e13-11e8-8060-e284abfd2bc4",
-            "name": "Europe",
-            "flag": "europe",
-            "parent": {
-              "id": "301e1b69-7e13-11e8-8060-e284abfd2bc4",
-              "name": "World",
-              "flag": "WOR"
-            }
-          }
-        },
-        "meta": {
-          "profile": {}
-        }
-      },
-      "position": 70,
-      "time": 74234,
-      "score": 74234,
-      "filename": "Replays\\Downloaded\\51907f15-c8ae-4412-a54d-8b63ac5e31f3_87246067-758d-4725-aaf7-5ae8413aae73_(1'14''23).replay.gbx",
-      "timestamp": "2026-12-30T00:20:05+00:00",
-      "url": "/api/download/ghost/7a8b1d4c-9918-42e9-8b93-0f7852508aa1"
     },
     {
       "player": {
@@ -3807,6 +3807,6 @@
       "url": "/api/download/ghost/3e43899b-1eb5-4f30-aede-550809b4ba00"
     }
   ],
-  "playercount": 494,
+  "playercount": 495,
   "lockedLeaderboard": false
 }
